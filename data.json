@@ -9,6 +9,15 @@
     "date": "2025-09-04"
   },
   {
+    "slug": "remio",
+    "title": "Remio",
+    "description": "लोकल-फर्स्ट AI मेमोरी और पर्सनल नॉलेज बेस",
+    "image": "https://remio.ai/favicon.ico",
+    "link": "https://remio.ai",
+    "tags": ["नॉलेज बेस", "उत्पादकता", "AI मेमोरी"],
+    "date": "2026-06-25"
+  },
+  {
     "slug": "copygenius",
     "title": "CopyGenius",
     "description": "मार्केटिंग के लिए AI कॉपीराइटिंग असिस्टेंट",
